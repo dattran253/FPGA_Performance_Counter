@@ -2,6 +2,8 @@
 
 Custom IP đo số chu kỳ clock trên FPGA Arty A7-35T, tích hợp với MicroBlaze thông qua AXI4-Lite.
 
+**Báo cáo môn học:** [Tải báo cáo PDF (45 trang)](baocaotkhtn%282%29.pdf)
+
 ## Thông tin thiết kế
 
 - Vivado / Vitis 2022.2; FPGA: xc7a35ticsg324-1L (Digilent Arty A7-35).
