@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="meter_test" location="C:/thietkehtn/lab_perfcnt_ip/meter_test" platform="C:/thietkehtn/lab_perfcnt_ip/meter100/export/meter100/meter100.xpfm" platformUID="xilinx:arty-a7-35::0.0(custom)" systemProject="meter_test_system" sysConfig="meter100" runtime="cpp" cpu="standalone_domain" cpuInstance="microblaze_0" os="standalone" mssSignature="53bd5377c9850d6ef6dc61be11fac9fd">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.230215696">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.463501538" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>

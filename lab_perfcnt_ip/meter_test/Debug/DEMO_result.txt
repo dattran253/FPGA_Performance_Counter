@@ -1,0 +1,11 @@
+ARTY A7-35T    |    MicroBlaze    |    100 MHz    |    10 ns/cycle
+30/12/2026   23:25:58    JTAG  |  Hardware STOP: 10 / 20 / 30 / 40
+
+Channel     Address        Cycles       Time (ns)
+CH0         0x44A00008         10            100
+CH1         0x44A0000C         20            200
+CH2         0x44A00010         30            300
+CH3         0x44A00014         40            400
+
+RUNNING = 0x0     Status: PASS
+

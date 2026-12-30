@@ -1,0 +1,18 @@
+# Vivado and Vitis temporary files
+.Xil/
+.metadata/
+*.cache/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.hw/
+*.jou
+*.log
+*.dcp
+*.wdb
+*.wcfg
+*.backup
+*.o
+*.d
+Thumbs.db
+.DS_Store

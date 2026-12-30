@@ -1,0 +1,11 @@
+ARTY A7-35T    |    MicroBlaze    |    100 MHz    |    10 ns/cycle
+30/12/2026   22:11:15    JTAG register readback
+
+Channel     Address        Cycles       Time (ns)
+CH0         0x44A00008       1698          16980
+CH1         0x44A0000C       3410          34100
+CH2         0x44A00010       5129          51290
+CH3         0x44A00014       6852          68520
+
+RUNNING = 0x0     Status: PASS
+
